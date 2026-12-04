@@ -9,7 +9,7 @@
 
 ### Sobre mí
 
-Desarrollador de software y especialista en soporte TI con experiencia en entornos corporativos (**Halliburton de México** y **Marinsa de México**), enfocado en construir soluciones prácticas web, móviles y de automatización de procesos que resuelvan necesidades reales de negocio.
+Desarrollador de software y especialista en soporte TI con experiencia en entornos corporativos, enfocado en construir soluciones prácticas web, móviles y de automatización de procesos que resuelvan necesidades reales de negocio.
 
 - Desarrollo de aplicaciones **web full-stack** (PHP, Laravel, MySQL, JavaScript) y **Android nativo** (Kotlin, Jetpack Compose).
 - Automatización de flujos internos, gestión documental y análisis de datos con **Microsoft Power Platform** (Power Apps, Power Automate, Power BI).
